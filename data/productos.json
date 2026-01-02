@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nombre": "Matera",
+    "precio": 25000,
+    "img": "matera.jpeg"
+  },
+  {
+    "id": 2,
+    "nombre": "Vaso Quencher",
+    "precio": 18000,
+    "img": "quencher.jpeg"
+  },
+  {
+    "id": 3,
+    "nombre": "Mate",
+    "precio": 18000,
+    "img": "mates.jpeg"
+  },
+  {
+    "id": 4,
+    "nombre": "Termo con mate",
+    "precio": 28000,
+    "img": "termomate.jpeg"
+  },
+  {
+    "id": 5,
+    "nombre": "Termo",
+    "precio": 25000,
+    "img": "termo.jpeg"
+  }
+]
